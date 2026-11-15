@@ -6,13 +6,13 @@
 
 设备身份工具箱：**P-256 设备身份原语**，加上**平台原生的硬件密钥库**。
 
-[![License](https://img.shields.io/github/license/Qualia2FA/QualiaDeviceIdentityKit?label=License)][License]
-[![Releases](https://img.shields.io/github/downloads/Qualia2FA/QualiaDeviceIdentityKit/total?logo=github&label=Downloads)][Releases]
+[![License](https://img.shields.io/github/license/QualiaApps/QualiaDeviceIdentityKit?label=License)][License]
+[![Releases](https://img.shields.io/github/downloads/QualiaApps/QualiaDeviceIdentityKit/total?logo=github&label=Downloads)][Releases]
 [![crates.io](https://img.shields.io/crates/d/qualia-dik?logo=crates.io&label=crates.io+Downloads)][crates.io]
 
 [License]: LICENSE
 
-[Releases]: https://github.com/Qualia2FA/QualiaDeviceIdentityKit/releases
+[Releases]: https://github.com/QualiaApps/QualiaDeviceIdentityKit/releases
 
 [crates.io]: https://crates.io/crates/qualia-dik
 

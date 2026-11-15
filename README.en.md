@@ -2,18 +2,18 @@
 
 # QualiaDeviceIdentityKit
 
-[简体中文](https://github.com/Qualia2FA/QualiaDeviceIdentityKit/blob/master/README.md) | English
+[简体中文](https://github.com/QualiaApps/QualiaDeviceIdentityKit/blob/master/README.md) | English
 
 A device identity toolkit: **P-256 device identity primitives** plus **platform-native
 hardware keystores**.
 
-[![License](https://img.shields.io/github/license/Qualia2FA/QualiaDeviceIdentityKit?label=License)][License]
-[![Releases](https://img.shields.io/github/downloads/Qualia2FA/QualiaDeviceIdentityKit/total?logo=github&label=Downloads)][Releases]
+[![License](https://img.shields.io/github/license/QualiaApps/QualiaDeviceIdentityKit?label=License)][License]
+[![Releases](https://img.shields.io/github/downloads/QualiaApps/QualiaDeviceIdentityKit/total?logo=github&label=Downloads)][Releases]
 [![crates.io](https://img.shields.io/crates/d/qualia-dik?logo=crates.io&label=crates.io+Downloads)][crates.io]
 
-[License]: https://github.com/Qualia2FA/QualiaDeviceIdentityKit/blob/master/LICENSE
+[License]: https://github.com/QualiaApps/QualiaDeviceIdentityKit/blob/master/LICENSE
 
-[Releases]: https://github.com/Qualia2FA/QualiaDeviceIdentityKit/releases
+[Releases]: https://github.com/QualiaApps/QualiaDeviceIdentityKit/releases
 
 [crates.io]: https://crates.io/crates/qualia-dik
 
@@ -233,7 +233,7 @@ The `CRATES_IO_PUBLISH_KEY` secret (a crates.io API token with the `publish-new`
 
 ## License
 
-LGPL-3.0-or-later; see [LICENSE](https://github.com/Qualia2FA/QualiaDeviceIdentityKit/blob/master/LICENSE) and [COPYING.LESSER](https://github.com/Qualia2FA/QualiaDeviceIdentityKit/blob/master/COPYING.LESSER).
+LGPL-3.0-or-later; see [LICENSE](https://github.com/QualiaApps/QualiaDeviceIdentityKit/blob/master/LICENSE) and [COPYING.LESSER](https://github.com/QualiaApps/QualiaDeviceIdentityKit/blob/master/COPYING.LESSER).
 
 LGPL rather than MIT/Apache is deliberate: this crate handles the private keys behind a
 device identity, so any modification should come back as source that can be audited.
