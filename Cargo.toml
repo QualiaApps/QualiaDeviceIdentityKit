@@ -73,7 +73,7 @@ getrandom = { version = "0.4.3", optional = true }
 # BCrypt surface. Do not enable other features -- `windows-sys` features are
 # per-module switches, and extra ones noticeably increase compile time.
 [target.'cfg(target_os = "windows")'.dependencies]
-windows-sys = { version = "0.61", features = ["Win32_Security_Cryptography"] }
+windows-sys = { version = "0.101", features = ["Win32_Security_Cryptography"] }
 
 # Android Keystore. Android has no C API for it: a key is created and used through
 # `java.security` and `android.security.keystore`, so the calls are JNI calls into the
